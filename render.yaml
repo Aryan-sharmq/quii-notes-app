@@ -1,0 +1,13 @@
+# Optional Render Blueprint. In Render: New +  ->  Blueprint  ->  pick your repo.
+# If the blueprint route gives you any trouble, ignore this file and use the
+# manual "New Web Service" steps in DEPLOY.md instead (more reliable).
+services:
+  - type: web
+    name: quill
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node quill.js
+    envVars:
+      - key: NODE_VERSION
+        value: "20"

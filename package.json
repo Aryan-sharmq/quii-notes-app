@@ -1,0 +1,8 @@
+{
+  "name": "quill-agentic-notes",
+  "version": "1.0.0",
+  "description": "Quill — agentic notes. Single-file, zero-dependency Node server.",
+  "private": true,
+  "scripts": { "start": "node quill.js" },
+  "engines": { "node": ">=18" }
+}
